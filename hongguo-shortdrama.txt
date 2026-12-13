@@ -2,10 +2,19 @@
 ||pangolin-sdk-toutiao.com^
 ||pangolin-sdk-toutiao-b.com^
 ||pangolin-sdk-toutiao1.com^
+||pangolin-sdk-toutiao2.com^
+||pangolin-sdk-toutiao3.com^
+||pangolin16-normal-c-useast1a.byteoversea.com^
+||pangolin16.sgsnssdk.com^
 ||pglstatp-toutiao.com^
+||pglstatp-toutiao-b.com^
+||sf3-fe-tos.pglstatp-toutiao.com^
+||sf16-fe-tos.pglstatp-toutiao.com^
 |ad.zijieapi.com^
 |ad-lq.zijieapi.com^
 |ads.zijieapi.com^
+|ads3-normal-hl.zijieapi.com^
+|ads5-normal-hl.zijieapi.com^
 |ad.byteoversea.com^
 |ads.byteoversea.com^
 |is.snssdk.com^
@@ -14,3 +23,4 @@
 |toblog.ctobsnssdk.com^
 |tobapplog.ctobsnssdk.com^
 |mssdk.volces.com^
+|gromore.pangolin-sdk-toutiao.com^
