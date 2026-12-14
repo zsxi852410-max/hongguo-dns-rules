@@ -25,3 +25,10 @@
 |mssdk.volces.com^
 |gromore.pangolin-sdk-toutiao.com^
 |toblog.ctobsnssdk.com^
+|gecko.zijieapi.com.queniusz.com^
+|tnc3-alisc1.zijieapi.com.queniuyk.com^
+|pglstatp-toutiao.com^
+|pglstatp.com^
+|pangolin-sdk-toutiao.com^
+|pangolin-sdk-toutiao1.com^
+|pangolin-sdk-toutiao2.com^
