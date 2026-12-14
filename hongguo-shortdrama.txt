@@ -24,3 +24,4 @@
 |tobapplog.ctobsnssdk.com^
 |mssdk.volces.com^
 |gromore.pangolin-sdk-toutiao.com^
+|toblog.ctobsnssdk.com^
